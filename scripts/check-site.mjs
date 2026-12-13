@@ -96,6 +96,21 @@ try {
   // The missing output is already reported above.
 }
 
+try {
+  const listings = JSON.parse(await readFile(join(root, "_site/listings.json"), "utf8"));
+  const updatesListing = listings.find((listing) => listing.listing === "/updates.html");
+  if (!updatesListing) {
+    failures.push("rendered Updates listing metadata is missing");
+  } else {
+    const articleItems = new Set(articleSlugs.map((slug) => `/posts/${slug}/index.html`));
+    for (const item of updatesListing.items) {
+      if (!articleItems.has(item)) failures.push(`Updates listing contains a page outside the top-level posts: ${item}`);
+    }
+  }
+} catch (error) {
+  failures.push(`unable to verify Updates listing contents: ${error.message}`);
+}
+
 if (failures.length) {
   console.error("Site checks failed:\n- " + failures.join("\n- "));
   process.exit(1);

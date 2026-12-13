@@ -61,7 +61,7 @@ title: ""
 page-layout: full
 toc: false
 listing:
-  contents: "posts/*/index.qmd"
+  contents: "/posts/*/index.qmd"
   type: default
   sort: "date desc"
   fields: [date, title, description, categories, reading-time]

@@ -1,0 +1,11 @@
+---
+title: "FromNothing"
+description: "Презентации о базовых понятиях математики."
+categories: [Математика, FromNothing]
+---
+
+Презентации в порядке изучения:
+
+1. [Объекты и свойства](posts/objects/index.qmd)
+2. [Сравнение объектов](posts/objects-comparison/index.qmd)
+3. [Понятия и абстракции](posts/concepts/index.qmd)
