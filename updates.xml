@@ -17,7 +17,32 @@
 <width>144</width>
 </image>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Sun, 13 Sep 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Решение задачи о 9 монетах с помощью TLA+</title>
+  <link>https://zuzuka28.github.io/public-blog/posts/tla-puzzle-nine-coins/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="изначальное-описание-задачи" class="level2">
+
+<ul>
+<li>Есть 9 монет.</li>
+<li>Есть весы с гирями.</li>
+<li>Среди 9 монет содержится 1 фальшивая монета, которая отличается в весе.</li>
+<li>Требуется определить, какая монета является фальшивой за минимальное количество взвешиваний.</li>
+</ul>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Наверх</a> ]]></description>
+  <guid>https://zuzuka28.github.io/public-blog/posts/tla-puzzle-nine-coins/</guid>
+  <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Учимся моделировать системы математически</title>
   <link>https://zuzuka28.github.io/public-blog/posts/learn-tla/</link>
@@ -1115,6 +1140,30 @@ ChannelProtocol ---&gt; Modification
 <a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Наверх</a> ]]></description>
   <guid>https://zuzuka28.github.io/public-blog/posts/protocol-stand/</guid>
   <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>FromNothing</title>
+  <link>https://zuzuka28.github.io/public-blog/posts/fromnothing/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Презентации в порядке изучения:</p>
+<ol type="1">
+<li><a href="../../posts/fromnothing/posts/objects/index.html">Объекты и свойства</a></li>
+<li><a href="../../posts/fromnothing/posts/objects-comparison/index.html">Сравнение объектов</a></li>
+<li><a href="../../posts/fromnothing/posts/concepts/index.html">Понятия и абстракции</a></li>
+</ol>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Наверх</a> ]]></description>
+  <category>Математика</category>
+  <category>FromNothing</category>
+  <guid>https://zuzuka28.github.io/public-blog/posts/fromnothing/</guid>
+  <pubDate>Sun, 13 Dec 2026 21:55:04 GMT</pubDate>
 </item>
 </channel>
 </rss>

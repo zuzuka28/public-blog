@@ -2,46 +2,66 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zuzuka28.github.io/public-blog/updates.html</loc>
-    <lastmod>2026-10-11T19:21:58.510Z</lastmod>
+    <lastmod>2026-12-13T21:54:44.779Z</lastmod>
   </url>
   <url>
     <loc>https://zuzuka28.github.io/public-blog/posts/vulnerability-hunting/index.html</loc>
-    <lastmod>2026-10-11T19:21:58.505Z</lastmod>
+    <lastmod>2026-12-13T21:54:44.774Z</lastmod>
   </url>
   <url>
-    <loc>https://zuzuka28.github.io/public-blog/posts/protocol-stand/index.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
-  </url>
-  <url>
-    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/index.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
-  </url>
-  <url>
-    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/booking-problem.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
-  </url>
-  <url>
-    <loc>https://zuzuka28.github.io/public-blog/about.html</loc>
-    <lastmod>2026-10-11T19:21:58.500Z</lastmod>
-  </url>
-  <url>
-    <loc>https://zuzuka28.github.io/public-blog/index.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
-  </url>
-  <url>
-    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/doors-problem.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
+    <loc>https://zuzuka28.github.io/public-blog/posts/tla-puzzle-nine-coins/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.774Z</lastmod>
   </url>
   <url>
     <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/money-transfer-problem.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
+    <lastmod>2026-12-13T21:54:44.773Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/doors-problem.html</loc>
+    <lastmod>2026-12-13T21:54:44.773Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/fromnothing/posts/objects/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.772Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/fromnothing/posts/concepts/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.711Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.679Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/about.html</loc>
+    <lastmod>2026-12-13T21:54:44.676Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/fromnothing/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.680Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/fromnothing/posts/objects-comparison/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.744Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/booking-problem.html</loc>
+    <lastmod>2026-12-13T21:54:44.773Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/learn-tla/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.773Z</lastmod>
+  </url>
+  <url>
+    <loc>https://zuzuka28.github.io/public-blog/posts/protocol-stand/index.html</loc>
+    <lastmod>2026-12-13T21:54:44.773Z</lastmod>
   </url>
   <url>
     <loc>https://zuzuka28.github.io/public-blog/posts/vulnerability-hunting/applicability.html</loc>
-    <lastmod>2026-10-11T19:21:58.504Z</lastmod>
+    <lastmod>2026-12-13T21:54:44.774Z</lastmod>
   </url>
   <url>
     <loc>https://zuzuka28.github.io/public-blog/posts/vulnerability-hunting/interval-trees.html</loc>
-    <lastmod>2026-10-11T19:21:58.505Z</lastmod>
+    <lastmod>2026-12-13T21:54:44.774Z</lastmod>
   </url>
 </urlset>
